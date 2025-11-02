@@ -1,0 +1,16 @@
+<head>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<div class="header">
+  <%= title %>
+</div>
+<ul>
+  <% list.forEach((mes) => { %>
+    <%- include('content', {content: mes}); %>
+  <% }); %>
+</ul>
+
+<a href="/new">
+  <button>New Message</button>
+</a>
